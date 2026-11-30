@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>trove notes: write-ups from public healthcare filings</title>
+  <meta name="description" content="Write-ups from the public-domain healthcare data trove indexes: CMS Medicare cost reports, IRS Form 990 Schedule H, and FDA approval packages. Each states its filters and links to the underlying filings.">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="canonical" href="https://troveproject.com/notes/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="trove notes: write-ups from public healthcare filings">
+  <meta property="og:description" content="Write-ups from the public-domain healthcare data trove indexes: CMS Medicare cost reports, IRS 990 Schedule H, and FDA approval packages.">
+  <meta property="og:url" content="https://troveproject.com/notes/">
+  <meta property="og:image" content="https://troveproject.com/og-20261119.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="trove notes: write-ups from public healthcare filings">
+  <meta name="twitter:description" content="Write-ups from the public-domain healthcare data trove indexes.">
+  <meta name="twitter:image" content="https://troveproject.com/og-20261119.jpg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "trove", "item": "https://troveproject.com/"},
+    {"@type": "ListItem", "position": 2, "name": "Notes", "item": "https://troveproject.com/notes/"}
+  ]
+}
+  </script>
+  <style>
+    :root { color-scheme: light dark; --bg: #ffffff; --fg: #111111; --muted: #5a5a5a; --border: rgba(127, 127, 127, 0.3); --row-hover: rgba(127, 127, 127, 0.08); }
+    @media (prefers-color-scheme: dark) { :root { --bg: #111111; --fg: #f2f2f2; --muted: #adadad; } }
+    * { box-sizing: border-box; }
+    body { margin: 0 auto; padding: 4rem 1.5rem 6rem; max-width: 44rem; font: 15px/1.6 ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; background: var(--bg); color: var(--fg); }
+    .breadcrumb { color: var(--muted); margin: 0 0 1.25rem; font-size: 0.9em; }
+    .breadcrumb a { text-decoration: none; }
+    .breadcrumb a:hover { text-decoration: underline; }
+    h1 { font-size: 2.75rem; margin: 0 0 0.5rem; letter-spacing: -0.03em; font-weight: 700; }
+    .tagline { color: var(--muted); margin: 0 0 2rem; font-size: 1.1rem; }
+    section { margin-top: 2.5rem; }
+    h2 { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--muted); margin: 0 0 0.85rem; font-weight: 600; }
+    a { color: inherit; overflow-wrap: anywhere; }
+    a:hover { opacity: 0.7; }
+    :focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+
+    .doc-card { display: block; border: 1px solid var(--border); border-radius: 8px; padding: 1.5rem; text-decoration: none; color: inherit; transition: background 0.1s ease; margin-top: 1rem; }
+    .doc-card:hover { background: var(--row-hover); opacity: 1; }
+    .doc-tag { display: inline-block; font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin-bottom: 0.5rem; }
+    .doc-title { font-size: 1.15rem; font-weight: 700; margin: 0 0 0.4rem; letter-spacing: -0.01em; }
+    .doc-sub { color: var(--muted); font-size: 0.95em; margin: 0; }
+
+    footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85em; }
+    footer p { margin: 0 0 0.5rem; }
+    @media (max-width: 640px) { h1 { font-size: 2.1rem; } }
+  </style>
+</head>
+<body>
+  <p class="breadcrumb"><a href="/">trove</a> / Notes</p>
+
+  <header>
+    <h1>Notes</h1>
+    <p class="tagline">Write-ups from the published tables.</p>
+  </header>
+
+  <section>
+    <p>trove exists to make widely cited but hard-to-use public healthcare data queryable. Each note is written from the published tables, with the filters stated and links to the underlying filings so you can check it yourself.</p>
+  </section>
+
+  <section>
+    <h2>Notes</h2>
+    <a class="doc-card" href="/notes/charity-care-gap/">
+      <span class="doc-tag">CMS × IRS · tax year 2022 · revised November 2026</span>
+      <p class="doc-title">Hospital charity care: the IRS figure and the CMS figure, side by side</p>
+      <p class="doc-sub">Nonprofit hospitals publish a financial-assistance figure on IRS Form 990 Schedule H (line 7a) and a charity-care figure on the CMS cost report (Worksheet S-10, line 23). The two lines are defined differently, so they can differ when both are filed correctly. This note sets them side by side for 493 hospitals in 48 states, walks through Yale New Haven Hospital's two filings line by line, and lists what the components show, and do not show, for the 25 largest differences.</p>
+    </a>
+  </section>
+
+  <section>
+    <h2>The tools behind them</h2>
+    <ul>
+      <li><a href="/hospitals/">Hospital reporting</a> — a lookup of 2,099 matched nonprofit hospital systems with the IRS and CMS figures side by side, plus a ranked index of 493 hospitals.</li>
+      <li><a href="/drugs/">FDA drug approvals</a> — 331 novel approvals, 2021–2026, each with its approval package.</li>
+      <li><a href="/skills/">Claude Code skills</a> — ask questions over both datasets in plain English.</li>
+      <li><a href="/docs/">Docs</a> — plain-language explainers for each dataset.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>Notes are part of <a href="/">trove</a>, an open-source project by <a href="https://github.com/cbetz">Chris Betz</a>, written on personal time. Not affiliated with my employer; opinions my own. Not medical, legal, or financial advice. Corrections and methodology questions are welcome: <a href="https://github.com/cbetz/trove/issues">github.com/cbetz/trove/issues</a>.</p>
+    <p>More from Chris: <a href="https://cbetz.com">cbetz.com</a> · <a href="https://x.com/thechrisbetz">@thechrisbetz</a> on X · <a href="https://github.com/cbetz">github.com/cbetz</a>.</p>
+    <p>Source: <a href="https://github.com/cbetz/trove">github.com/cbetz/trove</a> · <a href="https://github.com/cbetz/trove">★ Star on GitHub</a></p>
+  </footer>
+
+  <script defer src="/_vercel/insights/script.js"></script>
+  <script defer src="/_vercel/speed-insights/script.js"></script>
+</body>
+</html>
